@@ -56,7 +56,7 @@
 <a href="https://github.com/iankingh/easy-eat">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/rpg/tavern-mobile.svg">
-    <img src="assets/rpg/tavern.svg" width="100%" alt="03 冒險者食堂：easy-eat。Vue 3 與 TypeScript 訂餐系統，以 Pinia、分層服務與 Mock API 實作訂單及後台管理。">
+    <img src="assets/rpg/tavern.svg" width="100%" alt="03 冒險者食堂：easy-eat。Vue 3 團訂系統，以 Cloudflare Workers 和 D1 處理訂單與後台管理。">
   </picture>
 </a>
 
@@ -86,7 +86,8 @@
 | 地點 | 探索內容 |
 | --- | --- |
 | [angular-examples](https://github.com/iankingh/angular-examples) | Angular 表單、HTTP、路由、Material 與測試 |
-| [easy-eat](https://github.com/iankingh/easy-eat) | Vue 3 訂餐流程與 Mock API |
+| [easy-eat](https://github.com/iankingh/easy-eat) | Vue 3、Cloudflare Workers 與 D1 團訂系統 |
+| [video-studio](https://github.com/iankingh/video-studio) | 在瀏覽器本機剪輯影片、製作轉場與遮蔽人臉 |
 | [javascript-examples](https://github.com/iankingh/javascript-examples) | ES6、非同步、DOM、Fetch 與圖片處理 |
 | [vue-examples](https://github.com/iankingh/vue-examples) | Vue 3 Composition API 範例；[vue2 分支](https://github.com/iankingh/vue-examples/tree/vue2) 保留歷史教材 |
 | [ng-advanced-210410](https://github.com/iankingh/ng-advanced-210410) | Angular 22 進階課程與 dashboard 練習 |
