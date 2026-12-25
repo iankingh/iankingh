@@ -4,15 +4,27 @@
 </picture>
 
 <p align="center">
+  <a href="#featured-quests--精選任務">精選任務</a> ·
   <a href="#skill-tree--技能樹">技能樹</a> ·
   <a href="#main-quests--主線副本">主線副本</a> ·
   <a href="#quest-log--任務紀錄">任務紀錄</a> ·
   <a href="#world-map--世界地圖">世界地圖</a>
 </p>
 
-我是 **Ian**，一位把想法鍛造成實用工具的開發者。冒險範圍從 Angular、Vue 的前端介面，到 Java 函式庫與 Spring Boot 整合；沿途的心得，寫進繁體中文技術筆記。
+我是 **Ian**，一位全端開發者。我用 React、Angular 和 Vue 打造操作介面，用 Node.js 和 Java 串接服務，也把開發過程寫成[繁體中文技術筆記](https://iankingh.github.io/blog/)。
 
-*A code adventurer crafting practical web applications, Java libraries, and reusable tools.*
+*I build local AI tools, web apps and Java libraries. I write about what I learn along the way.*
+
+## Featured quests / 精選任務
+
+| 專案 | 可以做什麼 |
+| --- | --- |
+| [Skills Manager](https://github.com/iankingh/skills-manager) | 在本機整理 Skills、Agent 與 MCP 設定，選擇要同步到哪些 AI 工具。 |
+| [台股策略實驗室](https://github.com/iankingh/tw-stock-strategy-lab) | 在[互動工作站](https://iankingh.github.io/tw-stock-strategy-lab/)切換個股日 K，比對盤前預測與實際收盤。 |
+| [Agent Skills](https://github.com/iankingh/agent-skills) | 瀏覽自製與收藏的技能，試試將 YouTube 影片整理成筆記。 |
+| [Easy Eat](https://github.com/iankingh/easy-eat) | 從點餐到後台管理，了解 Vue 與 TypeScript 如何處理訂單。 |
+| [Java Tools](https://github.com/iankingh/java-tools) | 按需取用 HTTP、Excel 與 Redis 等 Java 模組。 |
+| [技術部落格](https://github.com/iankingh/blog) | 閱讀[開發筆記](https://iankingh.github.io/blog/)，或查看 Hugo 與 NexT 的建站設定。 |
 
 ## Skill tree / 技能樹
 
@@ -21,7 +33,7 @@
   <img src="assets/rpg/skills.svg" width="100%" alt="技能樹：後端鍛造 Java 與 Spring Boot；前端法術 TypeScript、Angular 與 Vue；系統裝備 Docker、Redis 與 Kafka；被動技能測試與技術寫作。">
 </picture>
 
-**裝備欄**　`Java` · `Spring Boot` · `Gradle` · `TypeScript` · `Angular` · `Vue` · `Docker` · `Redis` · `Kafka` · `Hugo`
+**裝備欄**　`Java` · `Spring Boot` · `Gradle` · `TypeScript` · `Node.js` · `React` · `Angular` · `Vue` · `Docker` · `Redis` · `Kafka` · `Hugo`
 
 ## Main quests / 主線副本
 
